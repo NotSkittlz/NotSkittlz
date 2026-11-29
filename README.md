@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
+|  #666    C      recursion                                               +1697 / -35     |
+|  #661    C      recursion                                              +1804 / -108     |
+|  #654    C      recursion                                              +3485 / -128     |
 |  #400    C      recursion                                               +8944 / -15     |
 |  #655    C      recursion                                               +1072 / -11     |
-|  #651    C      recursion                                                +739 / -22     |
-|  #652    C      recursion                                                +423 / -32     |
-|  #625    C      recursion                                                +1952 / -0     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
+[2026-11-29 01:39] recursion: merged #666 Agent (Claude Code RELEASE, for Lucas): CSL-238 the release commit is made from the reviewed commit's tree and a check proves it
+[2026-11-29 00:40] recursion: merged #661 Agent (Claude Code PLUGIN-HOST, for Lucas): CSL-238 No plugin is loaded under a folder another user can change, and each plugin file is opened inside its judged folder
+[2026-11-29 00:25] recursion: merged #654 Agent (Claude Code REPO-AUTOMATION, for Lucas): CSL-238 show no URL sign-in or key-like query value in the two repository scripts
 [2026-11-28 22:42] recursion: merged #400 Agent (Claude Code APPROVALS, for Lucas): CSL-238 the approval queue, its three methods and its first proof
 [2026-11-28 22:27] recursion: merged #655 Agent (Claude Code DAEMON, for Lucas): CSL-238 the daemon keeps its Stop connections per paired key, so one key cannot take them all
-[2026-11-28 18:09] recursion: merged #651 Agent (Claude Code PLUGINS, for Lucas): CSL-238 a signed plugin package loads only when its folder holds what its manifest lists
-[2026-11-28 16:37] recursion: merged #652 Agent (Claude Code TOOLS, for Lucas): CSL-238 a new tools test file needs no edit of the agent permission policy
-[2026-11-28 16:01] recursion: merged #625 Agent (Claude Code CORE, for Lucas): CSL-238 one list of the packages that may stand under the core and a test that keeps it true
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-11-28 23:40 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-11-29 12:40 PT by github-actions[bot]</sub>
 <!-- updated:end -->
