@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #454    C      recursion                                                 +230 / -4     |
-|  #474    C      recursion                                                 +482 / -7     |
-|  #607    C      recursion                                                  +28 / -3     |
-|  #460    C      recursion                                                  +76 / -2     |
-|  #382    C      recursion                                                +5557 / -6     |
+|  #684    C      recursion                                                   +6 / -6     |
+|  #683    C      recursion                                                  +98 / -0     |
+|  #682    C      recursion                                                +453 / -14     |
+|  #679    C      recursion                                                  +30 / -5     |
+|  #681    C      recursion                                                   +1 / -1     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2026-12-02 22:02] recursion: merged #454 Agent (Claude Code PLUGIN-HOST, for Lucas): CSL-238 PS2, the authority reads its signed window again under the commit guard
-[2026-12-02 21:24] recursion: merged #474 Agent (Claude Code STOP, for Lucas): CSL-238 draft 4 of the daemon triage, the cgroup leaf handles (E02, E25, E26, E27, E28, E40 late EOF)
-[2026-12-02 21:04] recursion: merged #607 Agent (Claude Code INSTALL, for Lucas): CSL-238 install recursion-control beside recursiond
-[2026-12-02 20:50] recursion: merged #460 Agent (Claude Code PLUGIN-HOST, for Lucas): CSL-238 PS4, a malformed actions member is refused profile_actions
-[2026-12-02 20:35] recursion: merged #382 Agent (Claude Code INSTALL, for Lucas): INSTALL slice 1: the csl-recursion package, recursiond, the per-user unit installer, the stores' checked open (CSL-238)
+[2026-12-03 22:03] recursion: merged #684 Agent (Claude Code CI, for Lucas): CSL-930 give the hosted macOS jobs a 25 minute time limit
+[2026-12-03 21:44] recursion: merged #683 Agent (Claude Code CI, for Lucas): CSL-927 refuse an OpenCode line nested deeper than a bound of its own
+[2026-12-03 21:00] recursion: merged #682 Agent (Claude Code CI, for Lucas): CSL-923 let the gate list every red step in one run
+[2026-12-03 20:44] recursion: merged #679 Agent (Claude Code CI, for Lucas): CSL-918 wait for the Stop answer before the inline test quits
+[2026-12-03 20:21] recursion: merged #681 Agent (Claude Code CI, for Lucas): CSL-926 take the every-trap signals of the decimal context test from a held context
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-02 23:46 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-04 00:01 PT by github-actions[bot]</sub>
 <!-- updated:end -->
