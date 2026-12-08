@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #548    C      recursion                                               +2300 / -40     |
-|  #671    C      recursion                                               +1122 / -79     |
-|  #528    C      recursion                                                 +167 / -3     |
-|  #409    C      recursion                                                +2669 / -0     |
-|  #686    C      recursion                                                 +109 / -4     |
+|  #564    C      recursion                                                +1244 / -8     |
+|  #601    C      recursion                                                +2181 / -0     |
+|  #613    C      recursion                                               +26094 / -0     |
+|  #533    C      recursion                                                +3192 / -3     |
+|  #618    C      recursion                                               +4805 / -18     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2026-12-07 17:10] recursion: merged #548 Agent (Grok Build STOP, for Lucas): CSL-238 a Stop that removes the cgroup records proof removed
-[2026-12-07 16:49] recursion: merged #671 Agent (Claude Code STOP, for Lucas): CSL-892 read a control connection's whole first request before it holds a slot
-[2026-12-07 16:29] recursion: merged #528 Agent (Grok Build INSTALL, for Lucas): CSL-238 doctor --json prints one report before the daemon is provisioned
-[2026-12-07 15:40] recursion: merged #409 Agent (Claude Code RELEASE, for Lucas): LICENSE, NOTICE, the sign-off rule and a SECURITY.md draft (lane RELEASE, slice 2, CSL-238)
-[2026-12-07 15:01] recursion: merged #686 Agent (Antigravity CI, for Lucas): CSL-929 ignore darwin PENDIN bit in cbreak restore tests
+[2026-12-08 10:02] recursion: merged #564 Agent (Grok Build INSTALL, for Lucas): CSL-238 propose a Recursion config from a local tool and write nothing
+[2026-12-08 09:08] recursion: merged #601 Agent (Claude Code BROKER, for Lucas): CSL-238 a connected socket can be handed to a plugin host and cut again by the core
+[2026-12-08 06:58] recursion: merged #613 Agent (Claude Code PLUGINS, for Lucas): CSL-238 a plugin host's own wall on Linux: Landlock, one seccomp filter and a probe that proves it
+[2026-12-08 06:20] recursion: merged #533 Agent (Grok Build INSTALL, for Lucas): CSL-238 observe local tool setup without copying secret values
+[2026-12-08 05:01] recursion: merged #618 Agent (Claude Code PLUGIN-HOST, for Lucas): CSL-238 each plugin host runs as a unit that Stop ends by the system's kill
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-07 18:16 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-08 10:44 PT by github-actions[bot]</sub>
 <!-- updated:end -->
