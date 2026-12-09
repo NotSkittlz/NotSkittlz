@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #564    C      recursion                                                +1244 / -8     |
-|  #601    C      recursion                                                +2181 / -0     |
-|  #613    C      recursion                                               +26094 / -0     |
-|  #533    C      recursion                                                +3192 / -3     |
-|  #618    C      recursion                                               +4805 / -18     |
+|  #699    C      recursion                                                 +596 / -7     |
+|  #696    C      recursion                                                +287 / -38     |
+|  #698    C      recursion                                                  +11 / -7     |
+|  #554    C      recursion                                                +421 / -11     |
+|  #608    C      recursion                                                +2340 / -0     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2026-12-08 10:02] recursion: merged #564 Agent (Grok Build INSTALL, for Lucas): CSL-238 propose a Recursion config from a local tool and write nothing
-[2026-12-08 09:08] recursion: merged #601 Agent (Claude Code BROKER, for Lucas): CSL-238 a connected socket can be handed to a plugin host and cut again by the core
-[2026-12-08 06:58] recursion: merged #613 Agent (Claude Code PLUGINS, for Lucas): CSL-238 a plugin host's own wall on Linux: Landlock, one seccomp filter and a probe that proves it
-[2026-12-08 06:20] recursion: merged #533 Agent (Grok Build INSTALL, for Lucas): CSL-238 observe local tool setup without copying secret values
-[2026-12-08 05:01] recursion: merged #618 Agent (Claude Code PLUGIN-HOST, for Lucas): CSL-238 each plugin host runs as a unit that Stop ends by the system's kill
+[2026-12-09 02:19] recursion: merged #699 CSL-238: string and canonical JSON fast paths, paged run list, skip stopped in reconcile
+[2026-12-09 01:27] recursion: merged #696 CSL-238: document install, doctor, up, and first run in README with guard tests
+[2026-12-09 00:46] recursion: merged #698 CSL-974: swap held descriptor atomically with dup2 in handover test
+[2026-12-09 00:02] recursion: merged #554 Agent (Grok Build PLATFORM-MAC, for Lucas): CSL-238 operator reads take the peer uid from LOCAL_PEERCRED on darwin
+[2026-12-08 22:33] recursion: merged #608 Agent (Claude Code TRIAL, for Lucas): CSL-238 THE TRIAL: a tool that measures a plugin host's start time and idle memory
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-08 10:44 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-09 03:40 PT by github-actions[bot]</sub>
 <!-- updated:end -->
