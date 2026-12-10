@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #717    C      recursion                                                +482 / -13     |
-|  #706    C      recursion                                                +356 / -14     |
-|  #642    C      recursion                                                +1317 / -1     |
-|  #546    C      recursion                                                +513 / -20     |
-|  #697    C      recursion                                                 +634 / -0     |
+|  #549    C      recursion                                                +755 / -19     |
+|  #724    C      recursion                                                +903 / -50     |
+|  #722    C      recursion                                                +1584 / -1     |
+|  #721    C      recursion                                                +321 / -18     |
+|  #715    C      recursion                                                +436 / -25     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2026-12-09 19:17] recursion: merged #717 CSL-882: let the plugin host answer a load and add core_unavailable (S6-A)
-[2026-12-09 18:35] recursion: merged #706 CSL-973: one shared raw-byte reader of /proc/self/mountinfo
-[2026-12-09 17:24] recursion: merged #642 Agent (Claude Code BROWSER, for Lucas): CSL-238 a sealed local test site with its own request logs for the browser front
-[2026-12-09 16:40] recursion: merged #546 Agent (Grok Build PLATFORM-WIN, for Lucas): CSL-238 give the Windows child environment an allow-list
-[2026-12-09 15:23] recursion: merged #697 CSL-238: add installed-mode session evidence harness and tests
+[2026-12-10 13:48] recursion: merged #549 Agent (Grok Build PLATFORM-MAC, for Lucas): CSL-238 choose the daemon start path per platform, with a LaunchAgent check on macOS
+[2026-12-10 12:35] recursion: merged #724 CSL-238: Harden route adapters, setup guards, child env, and approval checks
+[2026-12-10 11:14] recursion: merged #722 CSL-238: free-threaded Linux CI leg, wheel build job and tag release workflows with SBOM
+[2026-12-10 10:10] recursion: merged #721 CSL-238: launch the TUI from recursiond, drop the retired MCP server, linear planning id pattern
+[2026-12-10 08:32] recursion: merged #715 CSL-952: aws key id shape and shown address locals
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-09 19:19 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-10 15:03 PT by github-actions[bot]</sub>
 <!-- updated:end -->
