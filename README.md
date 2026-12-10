@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #699    C      recursion                                                 +596 / -7     |
-|  #696    C      recursion                                                +287 / -38     |
-|  #698    C      recursion                                                  +11 / -7     |
-|  #554    C      recursion                                                +421 / -11     |
-|  #608    C      recursion                                                +2340 / -0     |
+|  #717    C      recursion                                                +482 / -13     |
+|  #706    C      recursion                                                +356 / -14     |
+|  #642    C      recursion                                                +1317 / -1     |
+|  #546    C      recursion                                                +513 / -20     |
+|  #697    C      recursion                                                 +634 / -0     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2026-12-09 02:19] recursion: merged #699 CSL-238: string and canonical JSON fast paths, paged run list, skip stopped in reconcile
-[2026-12-09 01:27] recursion: merged #696 CSL-238: document install, doctor, up, and first run in README with guard tests
-[2026-12-09 00:46] recursion: merged #698 CSL-974: swap held descriptor atomically with dup2 in handover test
-[2026-12-09 00:02] recursion: merged #554 Agent (Grok Build PLATFORM-MAC, for Lucas): CSL-238 operator reads take the peer uid from LOCAL_PEERCRED on darwin
-[2026-12-08 22:33] recursion: merged #608 Agent (Claude Code TRIAL, for Lucas): CSL-238 THE TRIAL: a tool that measures a plugin host's start time and idle memory
+[2026-12-09 19:17] recursion: merged #717 CSL-882: let the plugin host answer a load and add core_unavailable (S6-A)
+[2026-12-09 18:35] recursion: merged #706 CSL-973: one shared raw-byte reader of /proc/self/mountinfo
+[2026-12-09 17:24] recursion: merged #642 Agent (Claude Code BROWSER, for Lucas): CSL-238 a sealed local test site with its own request logs for the browser front
+[2026-12-09 16:40] recursion: merged #546 Agent (Grok Build PLATFORM-WIN, for Lucas): CSL-238 give the Windows child environment an allow-list
+[2026-12-09 15:23] recursion: merged #697 CSL-238: add installed-mode session evidence harness and tests
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-09 03:40 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-09 19:19 PT by github-actions[bot]</sub>
 <!-- updated:end -->
