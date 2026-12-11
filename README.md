@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
+|  #739    C      recursion                                                +117 / -13     |
+|  #728    C      recursion                                                 +237 / -4     |
+|  #727    C      recursion                                                 +126 / -6     |
 |  #549    C      recursion                                                +755 / -19     |
 |  #724    C      recursion                                                +903 / -50     |
-|  #722    C      recursion                                                +1584 / -1     |
-|  #721    C      recursion                                                +321 / -18     |
-|  #715    C      recursion                                                +436 / -25     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
+[2026-12-11 05:27] recursion: merged #739 CSL-238: make the four tests that failed on hosted linux-314t hold on every run
+[2026-12-11 04:42] recursion: merged #728 CSL-238: take plain text past the TUI sanitizer per character work and keep approval record constants
+[2026-12-10 15:28] recursion: merged #727 CSL-238: end proxy URLs at the text end, fold Windows override denials and read sign-ins as the URL library does
 [2026-12-10 13:48] recursion: merged #549 Agent (Grok Build PLATFORM-MAC, for Lucas): CSL-238 choose the daemon start path per platform, with a LaunchAgent check on macOS
 [2026-12-10 12:35] recursion: merged #724 CSL-238: Harden route adapters, setup guards, child env, and approval checks
-[2026-12-10 11:14] recursion: merged #722 CSL-238: free-threaded Linux CI leg, wheel build job and tag release workflows with SBOM
-[2026-12-10 10:10] recursion: merged #721 CSL-238: launch the TUI from recursiond, drop the retired MCP server, linear planning id pattern
-[2026-12-10 08:32] recursion: merged #715 CSL-952: aws key id shape and shown address locals
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-10 15:03 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-11 07:21 PT by github-actions[bot]</sub>
 <!-- updated:end -->
