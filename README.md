@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #739    C      recursion                                                +117 / -13     |
-|  #728    C      recursion                                                 +237 / -4     |
-|  #727    C      recursion                                                 +126 / -6     |
-|  #549    C      recursion                                                +755 / -19     |
-|  #724    C      recursion                                                +903 / -50     |
+|  #748    C      recursion                                                   +2 / -2     |
+|  #747    C      recursion                                                 +216 / -6     |
+|  #746    C      recursion                                                +143 / -11     |
+|  #759    C      recursion                                                 +204 / -5     |
+|  #758    C      recursion                                                +341 / -21     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2026-12-11 05:27] recursion: merged #739 CSL-238: make the four tests that failed on hosted linux-314t hold on every run
-[2026-12-11 04:42] recursion: merged #728 CSL-238: take plain text past the TUI sanitizer per character work and keep approval record constants
-[2026-12-10 15:28] recursion: merged #727 CSL-238: end proxy URLs at the text end, fold Windows override denials and read sign-ins as the URL library does
-[2026-12-10 13:48] recursion: merged #549 Agent (Grok Build PLATFORM-MAC, for Lucas): CSL-238 choose the daemon start path per platform, with a LaunchAgent check on macOS
-[2026-12-10 12:35] recursion: merged #724 CSL-238: Harden route adapters, setup guards, child env, and approval checks
+[2026-12-11 23:57] recursion: merged #748 CSL-238: reword two lines that match the pinned contract in Check 8
+[2026-12-11 23:20] recursion: merged #747 CSL-238: warn when a Windows policy file is present but ignored
+[2026-12-11 22:58] recursion: merged #746 CSL-238: lock OutputSanitizer and pin the Unicode 15.0.0 marked floor
+[2026-12-11 22:34] recursion: merged #759 CSL-238: hold four daemon and GUI inputs to the limits of what uses them
+[2026-12-11 22:09] recursion: merged #758 CSL-238: give the JSON encoder a private copy in canonical() and canonical_v0()
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-11 07:21 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-12 01:44 PT by github-actions[bot]</sub>
 <!-- updated:end -->
