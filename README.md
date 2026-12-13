@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #777    C      recursion                                                  +21 / -1     |
-|  #763    C      recursion                                                +353 / -10     |
-|  #774    C      recursion                                                  +94 / -1     |
-|  #773    C      recursion                                                 +130 / -8     |
-|  #772    C      recursion                                                 +100 / -2     |
+|  #822    C      recursion                                                +1508 / -0     |
+|  #712    C      recursion                                                +726 / -15     |
+|  #397    C      recursion                                                +7738 / -2     |
+|  #737    C      recursion                                                +4345 / -0     |
+|  #752    C      recursion                                                +727 / -13     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2026-12-12 20:24] recursion: merged #777 CSL-238: Keep engine membership stable during routing snapshots
-[2026-12-12 19:47] recursion: merged #763 CSL-238: keep empty client keys, free start slots on interrupt, and refuse unusable file paths
-[2026-12-12 19:00] recursion: merged #774 CSL-238: streamline core frame text, SQL splitting, TUI width and RPC envelope sizing
-[2026-12-12 17:55] recursion: merged #773 CSL-238: enforce timing bounds, discard unused process output and return Windows handles
-[2026-12-12 17:29] recursion: merged #772 CSL-238: wake approval waiters and preserve event fields across threads
+[2026-12-13 13:34] recursion: merged #822 CSL-238: Add the csl-plugin-host/1 flat call contract, CSLIPC01 ring frames and a capability allowlist
+[2026-12-13 13:11] recursion: merged #712 CSL-238: parallelize doctor probes, batch sweep observes, scope memos
+[2026-12-13 12:11] recursion: merged #397 Agent (Claude Code REMOTE, for Lucas): CSL-238 remote/, the SSH stdio relay, its client transport and pairing-state models (first slice)
+[2026-12-13 11:35] recursion: merged #737 CSL-238: add a refusal recovery catalogue, a human output flag and recursiond explain
+[2026-12-13 10:22] recursion: merged #752 CSL-238: D47 cap each run's stdout and stderr at 1 GiB: whole lines below the cap, then freeze, record and fence once, and answer output_limit
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-12 20:39 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-13 13:54 PT by github-actions[bot]</sub>
 <!-- updated:end -->
