@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #718    C      recursion                                                +953 / -14     |
-|  #590    C      recursion                                               +14953 / -0     |
-|  #636    C      recursion                                              +14398 / -14     |
-|  #823    C      recursion                                                 +153 / -6     |
-|  #736    C      recursion                                                +3407 / -0     |
+|  #838    C      recursion                                                +3432 / -0     |
+|  #837    C      recursion                                                +5265 / -0     |
+|  #834    C      recursion                                                +2742 / -0     |
+|  #839    C      recursion                                                +2149 / -2     |
+|  #835    C      recursion                                                +3082 / -0     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2026-12-14 06:09] recursion: merged #718 CSL-238: refuse to open WAL stores on an SQLite with the WAL-reset bug
-[2026-12-14 05:05] recursion: merged #590 Agent (Claude Code MCP, for Lucas): CSL-238 the MCP client's limits on an outside server, each a named constant in one place
-[2026-12-14 04:25] recursion: merged #636 Agent (Claude Code PLUGIN-INSTALL, for Lucas): CSL-238 install a plugin by id from a registry at a full commit
-[2026-12-14 03:32] recursion: merged #823 CSL-238: child_env sim: give socket.socketpair Windows' loopback TCP pair
-[2026-12-14 02:02] recursion: merged #736 CSL-238: add the clean-room Day-1 acceptance runner for an installed wheel, with its contract tests and A55 hooks
+[2026-12-15 01:38] recursion: merged #838 CSL-238: eval: add Wave 4.1 competition eval runner and signed repro scorecard
+[2026-12-15 01:11] recursion: merged #837 CSL-238: vfs: add copy-on-write virtual filesystem escalation classifier approval publish and Check-C W3.1
+[2026-12-14 22:52] recursion: merged #834 CSL-238: tests: add whole-daemon 2000-seed DST harness and Check-C W2.1a
+[2026-12-14 21:26] recursion: merged #839 CSL-238: daemon: add Wave 2.1b dependency-injection ports and Daemon ports seam
+[2026-12-14 19:37] recursion: merged #835 CSL-238: events: add TBW1 turn log with side blobs Windows handle hygiene and Check-C W2.2
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-14 06:28 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-15 06:08 PT by github-actions[bot]</sub>
 <!-- updated:end -->
