@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #838    C      recursion                                                +3432 / -0     |
-|  #837    C      recursion                                                +5265 / -0     |
-|  #834    C      recursion                                                +2742 / -0     |
-|  #839    C      recursion                                                +2149 / -2     |
-|  #835    C      recursion                                                +3082 / -0     |
+|  #844    C      recursion                                              +1293 / -156     |
+|  #845    C      recursion                                               +782 / -109     |
+|  #843    C      recursion                                              +662 / -1525     |
+|  #842    C      recursion                                               +1021 / -32     |
+|  #341    C      ai-investment-cockpit                                    +605 / -18     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,14 +34,14 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2026-12-15 01:38] recursion: merged #838 CSL-238: eval: add Wave 4.1 competition eval runner and signed repro scorecard
-[2026-12-15 01:11] recursion: merged #837 CSL-238: vfs: add copy-on-write virtual filesystem escalation classifier approval publish and Check-C W3.1
-[2026-12-14 22:52] recursion: merged #834 CSL-238: tests: add whole-daemon 2000-seed DST harness and Check-C W2.1a
-[2026-12-14 21:26] recursion: merged #839 CSL-238: daemon: add Wave 2.1b dependency-injection ports and Daemon ports seam
-[2026-12-14 19:37] recursion: merged #835 CSL-238: events: add TBW1 turn log with side blobs Windows handle hygiene and Check-C W2.2
+[2026-12-15 22:09] recursion: merged #844 CSL-238: consolidate wired daemon, IO, Win32, and hot-path salvage batch 2
+[2026-12-15 19:45] recursion: merged #845 CSL-238: consolidate wired security, concurrency, and stream boundary salvage batch 1
+[2026-12-15 18:29] recursion: merged #843 CSL-238: docs: streamline AGENTS.md and CLAUDE.md, update repo maps, and add budget guard
+[2026-12-15 17:41] recursion: merged #842 CSL-238: wheel diet, live runtime wiring, BS-20 CRLF cures, and wheel reachability gate
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
+[2026-11-18 17:17] ai-investment-cockpit: merged #333 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): the kill switch attempts every containment step and audits the ones that failed
 ```
 <!-- csl:end -->
 
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-15 06:08 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-16 00:41 PT by github-actions[bot]</sub>
 <!-- updated:end -->
