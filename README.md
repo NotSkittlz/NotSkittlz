@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
+|  #846    C      recursion                                               +1508 / -56     |
 |  #844    C      recursion                                              +1293 / -156     |
 |  #845    C      recursion                                               +782 / -109     |
 |  #843    C      recursion                                              +662 / -1525     |
 |  #842    C      recursion                                               +1021 / -32     |
-|  #341    C      ai-investment-cockpit                                    +605 / -18     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,6 +34,7 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
+[2026-12-17 05:20] recursion: merged #846 CSL-238: ci: parallelize tools/ci_gate.py test runner and harden AGENTS.md precedence rules
 [2026-12-15 22:09] recursion: merged #844 CSL-238: consolidate wired daemon, IO, Win32, and hot-path salvage batch 2
 [2026-12-15 19:45] recursion: merged #845 CSL-238: consolidate wired security, concurrency, and stream boundary salvage batch 1
 [2026-12-15 18:29] recursion: merged #843 CSL-238: docs: streamline AGENTS.md and CLAUDE.md, update repo maps, and add budget guard
@@ -41,7 +42,6 @@ $ tail -f /var/log/csl.log
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
-[2026-11-18 17:17] ai-investment-cockpit: merged #333 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): the kill switch attempts every containment step and audits the ones that failed
 ```
 <!-- csl:end -->
 
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-16 00:41 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-17 05:25 PT by github-actions[bot]</sub>
 <!-- updated:end -->
