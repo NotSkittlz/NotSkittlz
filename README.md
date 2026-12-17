@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #846    C      recursion                                               +1508 / -56     |
-|  #844    C      recursion                                              +1293 / -156     |
-|  #845    C      recursion                                               +782 / -109     |
-|  #843    C      recursion                                              +662 / -1525     |
-|  #842    C      recursion                                               +1021 / -32     |
+|  #852    C      recursion                                               +6239 / -27     |
+|  #851    C      recursion                                               +4127 / -18     |
+|  #847    C      recursion                                               +4493 / -64     |
+|  #849    C      recursion                                                +3149 / -7     |
+|  #848    C      recursion                                              +2636 / -124     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2026-12-17 05:20] recursion: merged #846 CSL-238: ci: parallelize tools/ci_gate.py test runner and harden AGENTS.md precedence rules
-[2026-12-15 22:09] recursion: merged #844 CSL-238: consolidate wired daemon, IO, Win32, and hot-path salvage batch 2
-[2026-12-15 19:45] recursion: merged #845 CSL-238: consolidate wired security, concurrency, and stream boundary salvage batch 1
-[2026-12-15 18:29] recursion: merged #843 CSL-238: docs: streamline AGENTS.md and CLAUDE.md, update repo maps, and add budget guard
-[2026-12-15 17:41] recursion: merged #842 CSL-238: wheel diet, live runtime wiring, BS-20 CRLF cures, and wheel reachability gate
+[2026-12-17 13:31] recursion: merged #852 CSL-238: Live native recursion_loop direct streaming loop, zero-custody egress broker, and local UDS engines
+[2026-12-17 11:48] recursion: merged #851 CSL-238: Wire live Control MCP subagents, Code-Mode, plugin tools, and external MCP bridge
+[2026-12-17 08:43] recursion: merged #847 CSL-238: sessions: wire live sessions, cross-family subagents, and MCP thread orchestration
+[2026-12-17 08:08] recursion: merged #849 CSL-238: Wire live classic-chatbot workspace and S1 surface render plan into daemon GUI
+[2026-12-17 06:39] recursion: merged #848 CSL-238: Wire live multi-CLI engine fleet via routes.driver_hooks and EngineTable
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-17 05:25 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-17 14:14 PT by github-actions[bot]</sub>
 <!-- updated:end -->
