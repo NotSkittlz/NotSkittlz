@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
+|  #850    C      recursion                                               +7518 / -12     |
+|  #853    C      recursion                                               +3788 / -14     |
 |  #852    C      recursion                                               +6239 / -27     |
 |  #851    C      recursion                                               +4127 / -18     |
 |  #847    C      recursion                                               +4493 / -64     |
-|  #849    C      recursion                                                +3149 / -7     |
-|  #848    C      recursion                                              +2636 / -124     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
+[2026-12-17 21:05] recursion: merged #850 CSL-238: workspace: wire causal flight-recorder, CoW vfs, TBW1 persistence, and wrong-node replay
+[2026-12-17 14:42] recursion: merged #853 CSL-238: Live cross-OS host persistence (launchd and win32) and approval-gated computer-use MCP tool
 [2026-12-17 13:31] recursion: merged #852 CSL-238: Live native recursion_loop direct streaming loop, zero-custody egress broker, and local UDS engines
 [2026-12-17 11:48] recursion: merged #851 CSL-238: Wire live Control MCP subagents, Code-Mode, plugin tools, and external MCP bridge
 [2026-12-17 08:43] recursion: merged #847 CSL-238: sessions: wire live sessions, cross-family subagents, and MCP thread orchestration
-[2026-12-17 08:08] recursion: merged #849 CSL-238: Wire live classic-chatbot workspace and S1 surface render plan into daemon GUI
-[2026-12-17 06:39] recursion: merged #848 CSL-238: Wire live multi-CLI engine fleet via routes.driver_hooks and EngineTable
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-17 14:14 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-17 21:35 PT by github-actions[bot]</sub>
 <!-- updated:end -->
