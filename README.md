@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
+|  #880    C      recursion                                             +2697 / -1067     |
 |  #879    C      recursion                                              +1560 / -699     |
 |  #878    C      recursion                                              +2901 / -994     |
 |  #877    C      recursion                                                +666 / -11     |
 |  #876    C      recursion                                              +1783 / -326     |
-|  #875    C      recursion                                               +155 / -170     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
+[2026-12-21 22:42] recursion: merged #880 CSL-238: daemon/mcp: harden Win32 result publication, registry locking, and MCP decode hot paths (GV-18a)
 [2026-12-21 13:31] recursion: merged #879 CSL-238: daemon & workspace: accelerate local-serve start path and guard flight store concurrency
 [2026-12-21 09:59] recursion: merged #878 CSL-238: daemon/mcp/routes: optimize Win32 O1 start and O4 plugin load latency
 [2026-12-21 04:44] recursion: merged #877 CSL-238: sessions: add event-driven in-process subagent completion and O2 handoff proof
 [2026-12-21 02:49] recursion: merged #876 CSL-238: daemon: accelerate in-process run.start and add per-run scoped engine-MCP grants
-[2026-12-21 00:28] recursion: merged #875 CSL-238: tests: run O1 p99 over live runtime+transport+adapter pool and O4 off-Linux via CrossOSPluginLoaderHost
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-21 16:46 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-22 06:19 PT by github-actions[bot]</sub>
 <!-- updated:end -->
