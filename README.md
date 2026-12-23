@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
+|  #884    C      recursion                                              +3581 / -465     |
 |  #883    C      recursion                                              +1914 / -622     |
 |  #882    C      recursion                                              +2204 / -586     |
 |  #880    C      recursion                                             +2697 / -1067     |
 |  #879    C      recursion                                              +1560 / -699     |
-|  #878    C      recursion                                              +2901 / -994     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
+[2026-12-23 01:24] recursion: merged #884 CSL-238: daemon: cut Win32 3.14t direct-loop tail latency and harden GIL/sidecar checks
 [2026-12-22 17:14] recursion: merged #883 CSL-238: wire cross-OS signed plugin host, trim daemon boot imports, and enforce honest O4/O5/O6 probes
 [2026-12-22 13:33] recursion: merged #882 CSL-238: daemon/tests: Win32 EcoQoS opt-out, daemon GC tuning, lazy boot diet, and honest O1/O5 probes (GV-19)
 [2026-12-21 22:42] recursion: merged #880 CSL-238: daemon/mcp: harden Win32 result publication, registry locking, and MCP decode hot paths (GV-18a)
 [2026-12-21 13:31] recursion: merged #879 CSL-238: daemon & workspace: accelerate local-serve start path and guard flight store concurrency
-[2026-12-21 09:59] recursion: merged #878 CSL-238: daemon/mcp/routes: optimize Win32 O1 start and O4 plugin load latency
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-22 22:14 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-23 06:02 PT by github-actions[bot]</sub>
 <!-- updated:end -->
