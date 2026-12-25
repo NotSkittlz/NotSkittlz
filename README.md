@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #894    C      recursion                                              +1995 / -693     |
-|  #893    C      recursion                                             +3467 / -2331     |
-|  #892    C      recursion                                                +752 / -46     |
-|  #890    C      recursion                                                 +846 / -3     |
-|  #889    C      recursion                                                +645 / -10     |
+|  #898    C      recursion                                                +5334 / -6     |
+|  #897    C      recursion                                                  +13 / -0     |
+|  #896    C      recursion                                              +1453 / -361     |
+|  #895    C      recursion                                                   +3 / -3     |
+|  #891    C      recursion                                                +1438 / -6     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2026-12-24 10:37] recursion: merged #894 CSL-238: daemon: trim Linux cold-boot and turn imports and harden pre-exec GIL probe identity
-[2026-12-24 06:26] recursion: merged #893 CSL-238: daemon: enforce pre-exec GIL refusal and trim cold Linux boot imports
-[2026-12-24 04:43] recursion: merged #892 CSL-238: daemon: pace Win32 slot minting and flusher QoS around publish
-[2026-12-24 04:08] recursion: merged #890 CSL-238: docs: add Beta v0.1.0b1 install guide, Win11 SAC path, and demo walkthrough
-[2026-12-24 02:41] recursion: merged #889 CSL-238: ci: add human-gated OIDC Trusted Publishing release workflow
+[2026-12-24 20:52] recursion: merged #898 CSL-238: isolation: add Wave 3A cross-OS CoW, LPAC pool, pre-exec trampoline, and CUA escrow
+[2026-12-24 18:19] recursion: merged #897 CSL-238: packaging: stage wave3a module paths in wheel exclude
+[2026-12-24 16:43] recursion: merged #896 CSL-238: daemon: tune early boot GC, trim cold typing and dataclass imports, and defer clean MCP bridge setup
+[2026-12-24 15:38] recursion: merged #895 CSL-238: tests: reword setting tiers skip reasons and one test name
+[2026-12-24 12:39] recursion: merged #891 CSL-238: packaging: configure csl-recursion 0.1.0b1 beta and gates
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-24 10:55 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-24 22:23 PT by github-actions[bot]</sub>
 <!-- updated:end -->
