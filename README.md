@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
+|  #959    C      recursion                                                 +10 / -11     |
+|  #958    C      recursion                                                   +3 / -3     |
+|  #949    C      recursion                                              +6335 / -114     |
+|  #957    C      recursion                                              +5140 / -586     |
 |  #930    C      recursion                                              +1380 / -271     |
-|  #929    C      recursion                                              +1436 / -254     |
-|  #942    C      recursion                                                +482 / -51     |
-|  #921    C      recursion                                              +1274 / -159     |
-|  #955    C      recursion                                                  +82 / -0     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
+[2026-12-27 11:42] recursion: merged #959 CSL-238: ci: allow W3.2c catalog updates and landed-slice merge_group skips in W3.2a g-own
+[2026-12-27 09:28] recursion: merged #958 CSL-238: verification: pin official TLA+ v1.8.0 tla2tools.jar SHA-256
+[2026-12-27 08:14] recursion: merged #949 CSL-238: wave3b: W3.2b 4-rung supervisory UX, principal registry, and mobile bridge
+[2026-12-27 06:58] recursion: merged #957 CSL-238: wave3b: W3.2a native runtime cutover, ring bridge, and two-tier perf gate
 [2026-12-27 04:48] recursion: merged #930 CSL-238: core: harden plugin security, ring lease, remote relay, and control plane concurrency
-[2026-12-27 04:25] recursion: merged #929 CSL-238: Harden FlightRecorder, FlightStore, WireAdmission, and TurnLog
-[2026-12-27 04:05] recursion: merged #942 CSL-238: routes: translate adapter failures, align loader doctor stages, and harden core utilities
-[2026-12-27 03:46] recursion: merged #921 CSL-238: core: optimize MCP transport framing, hook registry lifecycle, telemetry, security, and routing hotpaths
-[2026-12-27 03:23] recursion: merged #955 CSL-238: gitattributes: pin LF checkout for frozen eval protocol and analysis files
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-27 05:36 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-27 14:26 PT by github-actions[bot]</sub>
 <!-- updated:end -->
