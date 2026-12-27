@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #906    C      recursion                                               +160 / -169     |
-|  #905    C      recursion                                                   +9 / -4     |
-|  #904    C      recursion                                                  +0 / -13     |
-|  #903    C      recursion                                                +7078 / -0     |
-|  #901    C      recursion                                                +5948 / -6     |
+|  #908    C      recursion                                                +866 / -68     |
+|  #912    C      recursion                                              +1623 / -113     |
+|  #925    C      recursion                                               +450 / -114     |
+|  #909    C      recursion                                              +1168 / -213     |
+|  #907    C      recursion                                                +404 / -71     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2026-12-26 12:27] recursion: merged #906 CSL-238: native: verify post-read ring seals before publishing consumer tail
-[2026-12-26 09:56] recursion: merged #905 CSL-238: packaging: add optional native extra to csl-recursion pyproject
-[2026-12-25 13:08] recursion: merged #904 CSL-238: packaging: promote Wave 3A modules into csl-recursion wheel
-[2026-12-25 11:30] recursion: merged #903 CSL-238: verification: add Verus, Kani, Miri Tree Borrows, TLA-Verus proofs and 3-surface anti-vacuity gate
-[2026-12-25 07:39] recursion: merged #901 CSL-238: fleet-routes: add Wave 3A headless wire, local serving guard, and quota-burst fleet bus
+[2026-12-26 21:47] recursion: merged #908 CSL-238: Harden launcher dir-prep, session stop/complete atomicity, MCP pipe shutdown, and fastpath deadline math
+[2026-12-26 21:14] recursion: merged #912 CSL-238: Harden UI runner FPS timeouts, bounded CDP discovery aborts, and standalone eval/desktop gates
+[2026-12-26 20:43] recursion: merged #925 CSL-238: daemon: harden host-unit stop confirmation and Check-C mutant verification gates
+[2026-12-26 19:46] recursion: merged #909 CSL-238: ui: optimize 120Hz transcript DOM reuse, workspace sanitization, and lineage cycle guards
+[2026-12-26 18:29] recursion: merged #907 CSL-238: cli: polish beta v0.1.0b1 cross-OS entrypoints, WAL guidance, and install docs
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-26 14:00 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-26 21:58 PT by github-actions[bot]</sub>
 <!-- updated:end -->
