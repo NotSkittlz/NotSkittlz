@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #975    C      recursion                                                 +80 / -49     |
-|  #974    C      recursion                                                   +0 / -1     |
-|  #941    C      recursion                                                +4501 / -0     |
-|  #923    C      recursion                                                +6912 / -2     |
-|  #959    C      recursion                                                 +10 / -11     |
+|  #1008   C      recursion                                                 +440 / -0     |
+|  #972    G      recursion                                               +202 / -113     |
+|  #1006   C      recursion                                                +155 / -24     |
+|  #1002   C      recursion                                                +312 / -20     |
+|  #999    C      recursion                                                 +155 / -0     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2026-12-27 22:42] recursion: merged #975 CSL-238: docs: upgrade root README landing page and mark schema corpus generated
-[2026-12-27 21:58] recursion: merged #974 CSL-238: wave3b: W3.2-join include remote device_state in shipped wheel
-[2026-12-27 21:22] recursion: merged #941 CSL-238: wave3b: W3.2d ZDR flywheel stage controller, quarantine, compliance export, and signing prep
-[2026-12-27 20:39] recursion: merged #923 CSL-238: wave3b: W3.2c PQ transport, two-store sync, STORM/RSL, and hardware DSSE multisig
-[2026-12-27 11:42] recursion: merged #959 CSL-238: ci: allow W3.2c catalog updates and landed-slice merge_group skips in W3.2a g-own
+[2026-12-28 09:21] recursion: merged #1008 CSL-238: docs: add changelog, code of conduct, and docs index
+[2026-12-28 05:46] recursion: merged #972 CSL-238: docs: align SECURITY.md and PUBLIC-RELEASE.md for beta v0.1.0b1
+[2026-12-28 05:21] recursion: merged #1006 CSL-238: control: tighten --version usage errors, help epilog, and wheel-first demo walkthrough
+[2026-12-28 05:02] recursion: merged #1002 CSL-238: tools: handle darwin exiting-group EPERM during gate cleanup
+[2026-12-28 04:40] recursion: merged #999 CSL-238: daemon: enforce SO_EXCLUSIVEADDRUSE on Windows GUI loopback bind
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-27 22:54 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-28 14:40 PT by github-actions[bot]</sub>
 <!-- updated:end -->
