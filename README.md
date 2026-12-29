@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #1008   C      recursion                                                 +440 / -0     |
-|  #972    G      recursion                                               +202 / -113     |
-|  #1006   C      recursion                                                +155 / -24     |
-|  #1002   C      recursion                                                +312 / -20     |
-|  #999    C      recursion                                                 +155 / -0     |
+|  #1039   C      recursion                                                +302 / -50     |
+|  #1036   C      recursion                                                +113 / -33     |
+|  #1034   C      recursion                                                +580 / -79     |
+|  #1021   C      recursion                                                +472 / -57     |
+|  #1022   C      recursion                                                +537 / -14     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2026-12-28 09:21] recursion: merged #1008 CSL-238: docs: add changelog, code of conduct, and docs index
-[2026-12-28 05:46] recursion: merged #972 CSL-238: docs: align SECURITY.md and PUBLIC-RELEASE.md for beta v0.1.0b1
-[2026-12-28 05:21] recursion: merged #1006 CSL-238: control: tighten --version usage errors, help epilog, and wheel-first demo walkthrough
-[2026-12-28 05:02] recursion: merged #1002 CSL-238: tools: handle darwin exiting-group EPERM during gate cleanup
-[2026-12-28 04:40] recursion: merged #999 CSL-238: daemon: enforce SO_EXCLUSIVEADDRUSE on Windows GUI loopback bind
+[2026-12-28 23:18] recursion: merged #1039 CSL-238: docs: scrub internal operational references from AGENT-GOVERNANCE
+[2026-12-28 22:55] recursion: merged #1036 CSL-238: release: prepare beta v0.1.0b1 package metadata, docs, and publish guard
+[2026-12-28 22:38] recursion: merged #1034 CSL-238: plugin_security: harden destination IP filtering and optimize validation
+[2026-12-28 22:14] recursion: merged #1021 CSL-238: fleet: harden subscription route validation and fleet arbitration brokers
+[2026-12-28 21:52] recursion: merged #1022 CSL-238: approvals: harden cooldown eviction and affordance matching
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-28 14:40 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-28 23:22 PT by github-actions[bot]</sub>
 <!-- updated:end -->
