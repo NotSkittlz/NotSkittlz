@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #1269   C      recursion                                              +1962 / -114     |
-|  #1252   C      recursion                                                 +149 / -5     |
-|  #1264   C      recursion                                                +303 / -14     |
-|  #1258   C      recursion                                                +313 / -21     |
-|  #1266   C      recursion                                                +687 / -56     |
+|  #1300   C      recursion                                               +968 / -120     |
+|  #1295   C      recursion                                              +1115 / -196     |
+|  #1294   C      recursion                                                +769 / -80     |
+|  #1297   C      recursion                                              +1058 / -209     |
+|  #1292   C      recursion                                                +935 / -79     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2026-12-30 11:22] recursion: merged #1269 CSL-238: tui: harden keymap trie, teardown interruption recovery, frame budget, and projection bounds
-[2026-12-30 11:00] recursion: merged #1252 CSL-238: events: enforce exact integer bounds in turnlog and telemetry
-[2026-12-30 10:40] recursion: merged #1264 CSL-238: setup: harden deny streams and cache, open_guard limits, import keys, and posture paths
-[2026-12-30 10:18] recursion: merged #1258 CSL-238: workspace: preserve failed outcomes on surrogates and validate provenance paths
-[2026-12-30 09:58] recursion: merged #1266 CSL-238: approvals: harden veto digest scan, retire pre-check, primary-key and exact-string bounds
+[2026-12-30 22:27] recursion: merged #1300 CSL-238: eval: harden harness arms, gitutil, harvest, record, runner, scratch, standin, suite, tasks, and txtar
+[2026-12-30 22:07] recursion: merged #1295 CSL-238: control/mcp: harden extension tools, dispatch, computer use, host config, plugins, recovery, and local client
+[2026-12-30 21:42] recursion: merged #1294 CSL-238: control/mcp: harden server, framing, JSON-RPC, replies, stdio, socket check, diagnostics, and tools
+[2026-12-30 21:20] recursion: merged #1297 CSL-238: daemon: harden in-process launcher, fastpath, cross-OS store, frame scalar, run context, publish, and evidence
+[2026-12-30 20:56] recursion: merged #1292 CSL-238: tui: harden damage, events, frame oracle, SWAR scan, and view bounds
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-30 11:42 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-30 22:46 PT by github-actions[bot]</sub>
 <!-- updated:end -->
