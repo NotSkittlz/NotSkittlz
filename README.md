@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #1342   C      recursion                                                +244 / -81     |
-|  #1337   C      recursion                                             +2323 / -2074     |
-|  #1343   C      recursion                                                +180 / -63     |
-|  #1336   C      recursion                                             +1445 / -1172     |
-|  #1334   C      recursion                                                +198 / -62     |
+|  #1359   C      recursion                                               +388 / -220     |
+|  #1358   C      recursion                                               +835 / -619     |
+|  #1357   C      recursion                                               +961 / -723     |
+|  #1351   C      recursion                                             +2412 / -2074     |
+|  #1356   C      recursion                                               +598 / -407     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2026-12-31 11:58] recursion: merged #1342 CSL-238: sessions: optimize index and serialization hot paths in store
-[2026-12-31 11:37] recursion: merged #1337 CSL-238: plugin_host: split wall_linux monolith and speed up bpf assembly and serialization
-[2026-12-31 11:16] recursion: merged #1343 CSL-238: child_env: optimize host and cidr matching in egress broker
-[2026-12-31 10:52] recursion: merged #1336 CSL-238: gui: split surface_ir monolith and optimize compile and text checks
-[2026-12-31 10:25] recursion: merged #1334 CSL-238: core: reduce cold startup latency and import overhead for lean core
+[2026-12-31 22:58] recursion: merged #1359 CSL-238: control: trim methods table and accelerate canonical JCS
+[2026-12-31 22:36] recursion: merged #1358 CSL-238: daemon: split host_units module under 750 lines
+[2026-12-31 22:15] recursion: merged #1357 CSL-238: daemon: split control_adapter module under 750 lines
+[2026-12-31 21:51] recursion: merged #1351 CSL-238: plugin_security: split install module under 750 lines
+[2026-12-31 21:30] recursion: merged #1356 CSL-238: setup: split observe module under 750 lines
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-31 11:58 PT by github-actions[bot]</sub>
+<sub>Last updated 2026-12-31 23:12 PT by github-actions[bot]</sub>
 <!-- updated:end -->
