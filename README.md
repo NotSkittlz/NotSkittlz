@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #1359   C      recursion                                               +388 / -220     |
-|  #1358   C      recursion                                               +835 / -619     |
-|  #1357   C      recursion                                               +961 / -723     |
-|  #1351   C      recursion                                             +2412 / -2074     |
-|  #1356   C      recursion                                               +598 / -407     |
+|  #1389   C      recursion                                               +452 / -182     |
+|  #1385   C      recursion                                               +329 / -136     |
+|  #1387   C      recursion                                               +360 / -124     |
+|  #1386   C      recursion                                               +370 / -133     |
+|  #1383   C      recursion                                               +262 / -171     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2026-12-31 22:58] recursion: merged #1359 CSL-238: control: trim methods table and accelerate canonical JCS
-[2026-12-31 22:36] recursion: merged #1358 CSL-238: daemon: split host_units module under 750 lines
-[2026-12-31 22:15] recursion: merged #1357 CSL-238: daemon: split control_adapter module under 750 lines
-[2026-12-31 21:51] recursion: merged #1351 CSL-238: plugin_security: split install module under 750 lines
-[2026-12-31 21:30] recursion: merged #1356 CSL-238: setup: split observe module under 750 lines
+[2027-01-01 11:53] recursion: merged #1389 CSL-238: daemon: trim crossos registry module and speed up state lookup
+[2027-01-01 11:29] recursion: merged #1385 CSL-238: workspace: trim flight store module and speed up bundle queries
+[2027-01-01 11:00] recursion: merged #1387 CSL-238: daemon: trim crossos_routes and speed up route projection
+[2027-01-01 10:32] recursion: merged #1386 CSL-238: daemon: trim in_process_launcher and speed up runtime dispatch
+[2027-01-01 10:06] recursion: merged #1383 CSL-238: daemon: trim local transport module and speed up frame I/O
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2026-12-31 23:12 PT by github-actions[bot]</sub>
+<sub>Last updated 2027-01-01 12:00 PT by github-actions[bot]</sub>
 <!-- updated:end -->
