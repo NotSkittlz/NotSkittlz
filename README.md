@@ -16,11 +16,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 | Processes:                                                                              |
 |  PR#     Type   Process name                                     Memory (lines +/-)     |
 |=========================================================================================|
-|  #1414   C      recursion                                                 +128 / -0     |
-|  #1412   C      recursion                                               +397 / -103     |
-|  #1407   C      recursion                                               +1407 / -29     |
-|  #1406   C      recursion                                                +1734 / -5     |
-|  #1410   C      recursion                                                +369 / -22     |
+|  #1415   C      recursion                                               +1512 / -60     |
+|  #1426   C      recursion                                             +1469 / -1133     |
+|  #1425   C      recursion                                               +1236 / -20     |
+|  #1424   C      recursion                                                +449 / -10     |
+|  #1423   C      recursion                                                +451 / -59     |
 +-----------------------------------------------------------------------------------------+
 ```
 <!-- smi:end -->
@@ -34,11 +34,11 @@ Physics + Applied Math @ UC Berkeley. I build AI systems from CUDA kernels up to
 <!-- csl:start -->
 ```console
 $ tail -f /var/log/csl.log
-[2027-01-01 22:38] recursion: merged #1414 CSL-238: tui: add guarded ascii fast paths to fit_row and fit_indent
-[2027-01-01 22:09] recursion: merged #1412 CSL-238: child_env,approvals: validate windows paths, bound dns threads, and harden recover generation
-[2027-01-01 21:39] recursion: merged #1407 CSL-238: tui,workspace: add accessibility keybinding dictation seam and cow time-travel rewind
-[2027-01-01 21:15] recursion: merged #1406 CSL-238: remote,mesh: add 60s step-up replay fence, relay attenuation, and pq node routing
-[2027-01-01 20:51] recursion: merged #1410 CSL-238: control_transport: harden unix dirfd lock, trailing-slash checks, and bounded refusal history
+[2027-01-02 06:10] recursion: merged #1415 CSL-238: plugin_security: add pq key rotation, quorum revocation, and anchor rollover
+[2027-01-02 05:37] recursion: merged #1426 CSL-238: conformance: split rules.py into stdlib-only schema, model, and log helpers
+[2027-01-02 05:08] recursion: merged #1425 CSL-238: native,events: add wave 3b tbw1 lz4 chain kernel and native turnlog replay acceleration
+[2027-01-02 04:39] recursion: merged #1424 CSL-238: vfs: add literal prefilter and indexed glob fast paths in ops
+[2027-01-02 04:10] recursion: merged #1423 CSL-238: mesh: wire storm_rsl offline chain verification to native rsl backend with snapshot guards
 [2026-11-18 18:26] ai-investment-cockpit: merged #341 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): spine session and route consumer refuse uncorrelated, non-finite and malformed-contract inputs
 [2026-11-18 18:06] ai-investment-cockpit: merged #334 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): a replace's total is converted once to the size the book rests
 [2026-11-18 17:45] ai-investment-cockpit: merged #337 Agent (Claude Code COCKPIT, for Lucas): feat(CSL-238): PUT /limits reads, classifies, disarms and appends under one lock (W2)
@@ -61,5 +61,5 @@ $ tail -f /var/log/csl.log
 ---
 
 <!-- updated:start -->
-<sub>Last updated 2027-01-01 22:43 PT by github-actions[bot]</sub>
+<sub>Last updated 2027-01-02 10:32 PT by github-actions[bot]</sub>
 <!-- updated:end -->
